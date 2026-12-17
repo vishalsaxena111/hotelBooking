@@ -57,7 +57,7 @@ public class Hotel {
     private HotelContactInfo contactInfo;
 
     @Column(nullable = false)
-    private boolean active = true;
+    private boolean active;
 
 //    @OneToMany(mappedBy = "hotel", cascade = CascadeType.ALL, orphanRemoval = true)
 //    private List<Room> rooms = new ArrayList<>();
